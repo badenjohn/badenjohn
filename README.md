@@ -1,16 +1,20 @@
-## Hi there 👋
+# Baden John
 
-<!--
-**badenjohn/badenjohn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineer | C# & .NET**
 
-Here are some ideas to get you started:
+Interested in software engineering, application development and writing clean, maintainable code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technologies
+
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+## Current project
+
+**[Speed Converter](https://github.com/badenjohn/speed-converter)** — A lightweight command-line utility for data and transfer rate conversions, built with C# and .NET 10.
+
+---
+
+[Personal website](https://badenjohn.dev)
