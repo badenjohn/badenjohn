@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/badenjohn/badenjohn/774b6679448664bf3a4796a20bc52e18bd55dd97/assets/crest-navbar-professional.png" alt="badenjohn. — Software Engineer, C# and .NET" width="100%">
+<img src="./assets/crest-left-profile.png" alt="badenjohn. — Software Engineer, C# and .NET" width="100%">
 
 I enjoy seeing how small pieces of code come together to solve problems. I value simplicity and maintainability, and want to build software I can be proud of.
 
