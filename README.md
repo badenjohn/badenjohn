@@ -1,20 +1,23 @@
-# Baden John
+<picture>
+  <img src="./assets/crest-profile-banner.png" alt="Baden John — Software Engineer, C# and .NET" width="100%">
+</picture>
 
-**Software Engineer | C# & .NET**
+# Hi, I'm Baden.
 
-Interested in software engineering, application development and writing clean, maintainable code.
+I'm a Software Engineer focused on C# and .NET. I've always been fascinated by how small pieces of code come together to build something useful.
 
-## Technologies
+I value simplicity and maintainability, and I'm working on personal projects to develop my skills and build software I can be proud of.
 
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+## What I'm building
 
-## Current project
+**[Speed Converter](https://github.com/badenjohn/speed-converter)** — a C# and .NET 10 command-line utility that converts between six internet speed and data transfer rate units. I'm using it to explore reusable conversion logic and building maintainable applications.
 
-**[Speed Converter](https://github.com/badenjohn/speed-converter)** — A lightweight command-line utility for data and transfer rate conversions, built with C# and .NET 10.
+## What I work with
 
----
+C# · .NET · Git · GitHub
 
-[Personal website](https://badenjohn.dev)
+## Writing & notes
+
+I write about my projects, technical discoveries and what I'm learning along the way.
+
+[Website](https://badenjohn.dev) · [Articles](https://badenjohn.dev/posts/) · [Notes](https://badenjohn.dev/notes/)
