@@ -1,5 +1,5 @@
 <picture>
-  <img src="./assets/crest-profile-banner.png" alt="Baden John — Software Engineer, C# and .NET" width="100%">
+  <img src="./assets/original-b-profile-banner.png" alt="Baden John — Software Engineer, C# and .NET" width="100%">
 </picture>
 
 # Hi, I'm Baden.
