@@ -1,4 +1,4 @@
-<img src="./assets/crest-profile-banner.png" alt="badenjohn." width="100%">
+<img src="./assets/crest-navbar-green.png" alt="badenjohn." width="100%">
 
 Software Engineer focused on C# and .NET. I enjoy building useful, maintainable software.
 
