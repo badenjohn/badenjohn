@@ -14,7 +14,7 @@ An independent open-source studio building software worth using, however small. 
 
 ### <img src="./assets/sprig-icon.png" width="28" height="28" alt=""> Sprig
 
-Mosswright's first project: a desktop snippet manager for saving, organising and finding reusable code. In development with C# and .NET, targeting Windows, Linux and macOS for its first release.
+Mosswright's first project: a desktop snippet manager for saving, organising and finding reusable code. In development with C#, .NET and Avalonia, targeting Windows, Linux and macOS for its first release.
 
 ## Earlier work
 
