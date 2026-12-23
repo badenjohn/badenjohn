@@ -4,17 +4,29 @@
 
 # Hi, I'm Baden.
 
-I work with C# and .NET, build open-source tools through Mosswright, and write about what I'm learning. I value software that's useful, understandable and easy to maintain.
+I'm an independent software engineer focused on C#, .NET and cross-platform desktop development. I build practical software, share what I learn and care about writing code that's useful, understandable and maintainable.
 
 ## What I'm building
 
-### <img src="./assets/mosswright-icon.png" width="28" height="28" alt=""> Mosswright
+### <img src="./assets/mosswright-icon.png" width="28" height="28" alt=""> Mossright
 
-An independent open-source studio building software worth using, however small. Practical tools to support developers in their everyday work and learning.
+**Open source, done right.**
+
+I founded Mossright (Make Open Source Software Right) to build free, practical tools that help developers in their everyday work and learning. I lead its project planning, design, development and documentation.
+
+The aim is to keep software free to use, with voluntary funding planned to support development and maintenance. Funding is not open yet.
 
 ### <img src="./assets/sprig-icon.png" width="28" height="28" alt=""> Sprig
 
-Mosswright's first project: a desktop snippet manager for saving, organising and finding reusable code. In development with C#, .NET and Avalonia, targeting Windows, Linux and macOS for its first release.
+Mossright's first project — a desktop snippet manager for saving, organising and finding reusable code across programming languages.
+
+- **Stack:** C#, .NET and Avalonia
+- **Platforms:** Windows, Linux and macOS, planned for the first release
+- **Status:** In development; planned MIT-licensed release
+
+## What I'm learning
+
+I'm deepening my C# and .NET foundations through building real applications, with a focus on object-oriented programming, desktop UI development, application structure and testing.
 
 ## Earlier work
 
