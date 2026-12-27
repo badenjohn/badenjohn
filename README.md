@@ -1,7 +1,3 @@
-<picture>
-  <img src="./assets/badenjohn-profile-banner.png" alt="Baden John — Software Engineer, C# and .NET" width="100%">
-</picture>
-
 # Hi, I'm Baden.
 
 I'm an independent software engineer focused on C#, .NET and cross-platform desktop development. I build practical software, share what I learn and care about writing code that's useful, understandable and maintainable.
