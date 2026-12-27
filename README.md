@@ -10,4 +10,4 @@ I'm deepening my C# and .NET foundations through building real applications, wit
 
 [Speed Converter](https://github.com/badenjohn/speed-converter) — a .NET command-line utility for working with data sizes and transfer rates.
 
-[Website](https://badenjohn.dev) · [Writing & notes](https://badenjohn.dev/writing/) · [Artwork credits](./assets/BRAND-ASSETS.md)
+[Website](https://badenjohn.dev) · [Writing & notes](https://badenjohn.dev/writing/)
